@@ -14,7 +14,7 @@ st.set_page_config(
 # Load saved model
 @st.cache_resource
 def load_model():
-    with open("spam_model.pkl", "rb") as file:
+with open("spam_model.pkl", "rb") as file:
         model = pickle.load(file)
 
     with open("tfidf_vectorizer.pkl", "rb") as file:
@@ -23,7 +23,7 @@ def load_model():
     return model, vectorizer
 
 
-model, vectorizer = load_model()
+    model, vectorizer = load_model()
 
 # Clean message
 def clean_text(text):
