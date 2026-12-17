@@ -55,9 +55,9 @@ message = st.text_area(
 )
 
 # Prediction button
-if st.button("Check Message", type="primary"):
+    if st.button("Check Message", type="primary"):
 
-if not message.strip():
+    if not message.strip():
     st.warning("Please enter an SMS message.")
 
 else:
