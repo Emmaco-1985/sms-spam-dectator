@@ -13,7 +13,7 @@ st.set_page_config(
 
 # Load saved model
 @st.cache_resource
-    def load_model():
+def load_model():
     with open("spam_model.pkl", "rb") as file:
         model = pickle.load(file)
 
